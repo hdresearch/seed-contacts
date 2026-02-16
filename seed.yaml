@@ -9,9 +9,9 @@ seed:
     - name: "Noah"
       contact: "seed-architect"
   license: "CC-BY-4.0"
-  spec_version: "0.3.1"
-  spec_url: "https://seeds.vers.sh/spec/0.3.1"
-  spec_checksum: "sha256:pending"
+  spec_version: "0.4-rc1"
+  spec_url: "https://b6f1cc18-713a-4e3f-bb8d-a0064646f963.vm.vers.sh:3000/admin/seed-spec/raw/branch/main/src/spec-v0.4-rc1.md"
+  spec_checksum: "sha256:87d474a7f00fc82ec472843690f226f20f1ec3b0184010ca008ed4b08fb66559"
   risk_tier: "T1"
   capabilities:
     required:
