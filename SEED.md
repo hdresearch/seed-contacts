@@ -5,7 +5,7 @@ description = "A persistent registry of known agents and fleets. Maps names to S
 license = "CC-BY-4.0"
 
 spec_version = "0.5"
-spec_url = "https://b6f1cc18-713a-4e3f-bb8d-a0064646f963.vm.vers.sh:3000/admin/seed-spec/raw/branch/main/src/spec-v0.5.md"
+spec_url = "https://github.com/hdresearch/seed-spec/blob/main/src/spec-v0.5.md"
 spec_checksum = "sha256:81077cdd85490dd7a1d8d2e985815914ef84451dac580f9ee4feef074af29c09"
 
 content_hash = "sha256:a5769db4540f8aa114e691d5ee1a640b5fb8d2bd2baa03cbedeff24fd6bedd28"
